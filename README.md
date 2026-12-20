@@ -32,6 +32,3 @@ También cuenta con un menú de navegación, carrusel de imágenes y buscador vi
 - Bootstrap
 - Git y GitHub
 
----
-
-**Desarrollado por Ivón Vera** 💻
